@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Memories - My Love</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">💕 Love 💕</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="songs.html">Songs</a></li>
+            <li><a href="memories.html" class="active">Memories</a></li>
+        </ul>
+        <div class="menu-toggle">
+            <i class="fas fa-bars"></i>
+        </div>
+    </nav>
+
+    <!-- Music Player -->
+    <div class="music-player">
+        <button id="playBtn" onclick="toggleMusic()">
+            <i class="fas fa-play"></i> Play Love Song
+        </button>
+        <div class="song-info">
+            <span id="currentSong">❤️ My Love Song ❤️</span>
+        </div>
+    </div>
+
+    <audio id="bgMusic" loop>
+        <source src="song.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Header -->
+    <div class="page-header">
+        <h1>💎 Our Special Memories 💎</h1>
+        <p>Cherishing every moment together</p>
+    </div>
+
+    <!-- Timeline -->
+    <div class="timeline">
+        
+        <!-- Memory 1 -->
+        <div class="timeline-item">
+            <div class="timeline-image">
+                <img src="https://picsum.photos/seed/memory1/400/300" alt="Memory 1">
+            </div>
+            <div class="timeline-content">
+                <div class="timeline-date">❤️ First Meeting ❤️</div>
+                <h3>The Day We First Met</h3>
+                <p>
+                    The day our eyes met for the first time, I knew you were special. 
+                    Your smile captured my heart, and from that moment, I knew I wanted 
+                    to spend forever with you. That moment changed my life forever.
+                </p>
+            </div>
+        </div>
+
+        <!-- Memory 2 -->
+        <div class="timeline-item">
+            <div class="timeline-image">
+                <img src="https://picsum.photos/seed/memory2/400/300" alt="Memory 2">
+            </div>
+            <div class="timeline-content">
+                <div class="timeline-date">💕 First Date 💕</div>
+                <h3>Our First Date</h3>
+                <p>
+                    I still remember every detail of our first date. The way you laughed, 
+                    the stories we shared, and how time seemed to stop. That evening was 
+                    the beginning of our beautiful love story.
+                </p>
+            </div>
+        </div>
+
+        <!-- Memory 3 -->
+        <div class="timeline-item">
+            <div class="timeline-image">
+                <img src="https://picsum.photos/seed/memory3/400/300" alt="Memory 3">
+            </div>
+            <div class="timeline-content">
+                <div class="timeline-date">💖 First Kiss 💖</div>
+                <h3>The Sweet First Kiss</h3>
+                <p>
+                    That magical moment when our lips met for the first time. It felt like 
+                    time stood still and the world disappeared. In that moment, I knew you 
+                    were the one I wanted to kiss forever.
+                </p>
+            </div>
+        </div>
+
+        <!-- Memory 4 -->
+        <div class="timeline-item">
+            <div class="timeline-image">
+                <img src="https://picsum.photos/seed/memory4/400/300" alt="Memory 4">
+            </div>
+            <div class="timeline-content">
+                <div class="timeline-date">🌹 Saying "I Love You" 🌹</div>
+                <h3>Those Special Words</h3>
+                <p>
+                    The first time I said "I love you" and saw your beautiful smile. 
+                    You are my world, my everything, and I wanted you to know how much 
+                    you mean to me. Those words came straight from my heart.
+                </p>
+            </div>
+        </div>
+
+        <!-- Memory 5 -->
+        <div class="timeline-item">
+            <div class="timeline-image">
+                <img src="https://picsum.photos/seed/memory5/400/300" alt="Memory 5">
+            </div>
+            <div class="timeline-content">
+                <div class="timeline-date">💑 Our First Trip 💑</div>
+                <h3>Adventure Together</h3>
+                <p>
+                    Our first trip together was filled with laughter, exploration, and 
+                    precious moments. Every corner we discovered, we discovered together. 
+                    That adventure brought us even closer.
+                </p>
+            </div>
+        </div>
+
+        <!-- Memory 6 -->
+        <div class="timeline-item">
+            <div class="timeline-image">
+                <img src="https://picsum.photos/seed/memory6/400/300" alt="Memory 6">
+            </div>
+            <div class="timeline-content">
+                <div class="timeline-date">💍 Special Moment 💍</div>
+                <h3>A Moment to Remember</h3>
+                <p>
+                    Every moment spent with you is special, but some moments stand out. 
+                    Thank you for being my partner, my best friend, and my soulmate. 
+                    Here's to many more beautiful memories together!
+                </p>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Floating Hearts -->
+    <div class="hearts"></div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>Made with 💖 just for you</p>
+    </footer>
+
+<script src="script.js"></script>
+</body>
+</html>

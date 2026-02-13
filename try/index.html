@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Love - Home</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">
+            <span class="pulse">💕</span> Love <span class="pulse">💕</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html" class="active"><i class="fas fa-home"></i> Home</a></li>
+            <li><a href="memories.html"><i class="fas fa-history"></i> Memories</a></li>
+        </ul>
+        <div class="menu-toggle">
+            <i class="fas fa-bars"></i>
+        </div>
+    </nav>
+
+    <!-- Music Player -->
+    <div class="music-player">
+        <button id="playBtn" onclick="toggleMusic()">
+            <i class="fas fa-play"></i> Play Love Song
+        </button>
+        <div class="song-info">
+            <span id="currentSong">❤️ My Love Song ❤️</span>
+        </div>
+    </div>
+
+    <audio id="bgMusic" loop>
+        <source src="WhatsApp Audio 2026-02-14 at 12.08.14 AM.mpeg" type="audio/mpeg">
+    </audio>
+
+    <!-- Hero Section with Animation -->
+    <div class="hero">
+        <div class="hero-particles">
+            <span>💖</span><span>💕</span><span>💗</span><span>💓</span><span>💞</span><span>💘</span>
+            <span>❤️</span><span>💝</span><span>💟</span><span>💌</span>
+        </div>
+        <div class="hero-content">
+            <h1 class="title">
+    <span class="letter">I</span>
+    <span class="letter"> </span>
+    <span class="letter">L</span>
+    <span class="letter">O</span>
+    <span class="letter">V</span>
+    <span class="letter">E</span>
+    <span class="letter"> </span>
+    <span class="letter">Y</span>
+    <span class="letter">O</span>
+    <span class="letter">U</span>
+    <span class="letter"> </span>
+    <span class="letter">A</span>
+    <span class="letter">N</span>
+    <span class="letter">U</span>
+</h1>
+
+            <p class="subtitle">My Alagu  Pondati</p>
+            <div class="hero-buttons">
+                <a href="#love-section" class="hero-btn">💖Love you </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Photo Carousel -->
+    <section class="photo-carousel" id="love-section">
+        <h2 class="section-title">📸 Our Beautiful Moments 📸</h2>
+        <div class="carousel">
+            <div class="carousel-track">
+                <div class="carousel-item">
+                    <img src="WhatsApp Image 2026-02-13 at 10.46.51 PM.jpeg" alt="Photo 1">
+                    <div class="carousel-caption">❤️ My Love ❤️</div>
+                </div>
+                <div class="carousel-item">
+                    <img src="WhatsApp Image 2026-02-13 at 10.46.52 PM.jpeg" alt="Photo 2">
+                    <div class="carousel-caption">💕 Forever Together 💕</div>
+                </div>
+                <div class="carousel-item">
+                    <img src="WhatsApp Image 2026-02-13 at 11.00.07 PM.jpeg" alt="Photo 3">
+                    <div class="carousel-caption">💖 Sweet Moments 💖</div>
+                </div>
+                <div class="carousel-item">
+                    <img src="WhatsApp Image 2026-02-13 at 10.56.55 PM.jpeg" alt="Photo 4">
+                    <div class="carousel-caption">🌹 My Rose 🌹</div>
+                </div>
+                <div class="carousel-item">
+                    <img src="WhatsApp Image 2026-02-13 at 10.55.04 PM.jpeg" alt="Photo 5">
+                    <div class="carousel-caption">💑 Partners 💑</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <div class="container">
+        
+        <!-- Photo Section with Decoration -->
+        <div class="photo-section-wrapper">
+            <div class="photo-decoration left">
+                <span>🌸</span><span>🌺</span><span>🌷</span><span>🌹</span>
+            </div>
+            
+            <div class="photo-section">
+                
+            </div>
+            
+            <div class="photo-decoration right">
+                <span>🌹</span><span>🌷</span><span>🌺</span><span>🌸</span>
+            </div>
+        </div>
+
+        <!-- Message Section with Animation -->
+        <div class="message-box">
+            <div class="message-decoration top">
+                <span>💕</span><span>💖</span><span>💗</span><span>💓</span><span>💞</span>
+            </div>
+            <h2 id="message">You are my happiness 😊</h2>
+            <p class="message-date" id="da></p>
+            <div class="message-decoration bottom">
+                <span>💞</span><span>💓</span><span>💗</span><span>💖</span><span>💕</span>
+            </div>
+        </div>
+
+        <button class="love-btn" onclick="changeMessage()">
+            <i class="fas fa-heart"></i> New Love Message
+        </button>
+
+        <!-- Love Counter -->
+        <div class="love-counter">
+            <div class="counter-item">
+                <span class="counter-number" id="daysCounter">2555</span>
+                <span class="counter-label">Days of Love</span>
+            </div>
+            <div class="counter-item">
+                <span class="counter-number">∞</span>
+                <span class="counter-label">Forever</span>
+            </div>
+        </div>
+
+        <!-- Quick Links with Enhanced Style -->
+        <h2 class="section-title">💗 Explore Our Love 💗</h2>
+        <div class="quick-links">
+            <a href="songs.html" class="link-card">
+                <div class="link-icon">
+                    <i class="fas fa-music"></i>
+                </div>
+                <span>Our Songs</span>
+                <p class="link-desc">Melodies of our love</p>
+            </a>
+            <a href="memories.html" class="link-card">
+                <div class="link-icon">
+                    <i class="fas fa-history"></i>
+                </div>
+                <span>Memories</span>
+                <p class="link-desc">Cherished moments together</p>
+            </a>
+        </div>
+
+        <!-- Heart Gallery -->
+        <div class="heart-gallery">
+            <div class="heart-item" style="animation-delay: 0.1s">💖</div>
+            <div class="heart-item" style="animation-delay: 0.2s">💕</div>
+            <div class="heart-item" style="animation-delay: 0.3s">💗</div>
+            <div class="heart-item" style="animation-delay: 0.4s">💓</div>
+            <div class="heart-item" style="animation-delay: 0.5s">💞</div>
+            <div class="heart-item" style="animation-delay: 0.6s">💘</div>
+            <div class="heart-item" style="animation-delay: 0.7s">❤️</div>
+            <div class="heart-item" style="animation-delay: 0.8s">💝</div>
+        </div>
+
+    </div>
+
+    <!-- Floating Hearts -->
+    <div class="hearts"></div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p class="footer-text">Made with 💖 just for you</p>
+            <p class="footer-subtext"> Nishanth  Anusuya</p>
+        </div>
+    </footer>
+
+<script src="script.js"></script>
+</body>
+</html>
